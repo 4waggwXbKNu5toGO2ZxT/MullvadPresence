@@ -1,0 +1,9 @@
+{
+  "client_id": "REPLACE_WITH_YOUR_DISCORD_APP_ID",
+  "server": "se-sto-wg-101",
+  "real_ip": "192.0.2.1",
+  "mullvad_ip": "198.51.100.2",
+  "real_ip_url": "https://mullvad.net/en/check",
+  "mullvad_ip_url": "https://mullvad.net/en/check",
+  "elapsed_offset_seconds": 3388
+}
